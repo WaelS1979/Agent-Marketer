@@ -2,7 +2,7 @@
 
 > **Arabic Translation:** [status.ar.md](status.ar.md)  
 > **Last Updated:** 2026-12-28  
-> **Current Release:** `v0.18.0`  
+> **Current Release:** `v0.19.0`  
 > **License:** `AGPL-3.0` (Community / Open Source) + [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
 
 This file summarizes the public operational status of **Agent-Marketer** components and verification gates. Client-specific datasets, reports, and credentials are strictly excluded from version control (`.gitignore`).

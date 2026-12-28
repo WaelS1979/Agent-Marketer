@@ -6,7 +6,44 @@ All notable changes to **Agent-Marketer** are documented in this file following 
 
 ---
 
-## [Unreleased]
+## [0.19.0] - 2026-12-28
+
+### Added — Phase 1: Contracts & Declarative Pipelines
+
+- **Schemas package** (`src/agent_marketer/schemas/`): capability
+  manifest, pipeline, run, checkpoint, and artifact contracts, with
+  budget and provider-decision fields from day one and JSON Schema
+  export.
+- **Declarative pipelines** (`pipeline_defs/`): three `local_free`
+  pipelines (SEO preflight, B2B prospecting, executive dossier).
+  A contract test binds every handler to a real `MarketingRuntime`
+  callable; a manifest naming a non-existent handler fails CI.
+- **Multi-host entry files** (`CLAUDE.md`, `CODEX.md`, `CURSOR.md`,
+  `COPILOT.md`, `.windsurfrules`): thin pointers to `AGENTS.md` as
+  the single source of truth.
+- **Prompt gallery** (`PROMPT_GALLERY.md` / `.ar.md`): copy-ready
+  prompts tied to tested pipelines, planned ones labeled as planned.
+- **Roadmap & project document:** updated `ROADMAP.md` / `.ar.md`
+  (phases with exit gates, `v1.0.0` by criteria) and new
+  `PROJECT.md`.
+
+---
+
+## [0.18.1] - 2026-12-28
+
+### Fixed (found by clean-venv verification)
+
+- **Light install dashboard startup:** added `python-multipart` to the
+  `web` extra; FastAPI refused to boot without it, so the documented
+  first-success dashboard step failed on a clean install.
+- **Version drift:** `agent-marketer --version` reported `0.16.0`
+  against the `0.18.x` release; runtime and SEO-audit user-agent are
+  now in sync, with a regression test tying them to `VERSION`.
+- **CRM export count:** First Project docs said four CSV files; the
+  export produces five (HubSpot companies and contacts). Corrected
+  EN/AR.
+- **Docs guards:** tests now fail on hardcoded test counts in docs,
+  missing Arabic getting-started mirrors, and version drift.
 
 ### Documentation & Onboarding
 

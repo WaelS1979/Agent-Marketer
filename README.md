@@ -2,12 +2,12 @@
 
 <img src="docs/assets/agent-marketer-hero.jpg" alt="Agent-Marketer — Operating Framework for Marketing Agents" width="100%"/>
 
-# Agent-Marketer `v0.18.0`
+# Agent-Marketer `v0.19.0`
 ### Open-Source Operating Framework for Marketing Agents
 
 **Reusable marketing skills, local runtime tools, provider workflows, and operational safeguards for coding agents.**
 
-[![Version](https://img.shields.io/badge/Version-v0.18.0-6D28D9?style=for-the-badge)](VERSION)
+[![Version](https://img.shields.io/badge/Version-v0.19.0-6D28D9?style=for-the-badge)](VERSION)
 [![License](https://img.shields.io/badge/License-AGPL--3.0%20%7C%20Commercial-DC2626?style=for-the-badge)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](pyproject.toml)
 [![MCP Ready](https://img.shields.io/badge/MCP-Google%20Ads%20%7C%20Meta%20%7C%20Pipeboard%20%7C%20Adspirer-0284C7?style=for-the-badge)](tools/google_ads/tools_config.yaml)
@@ -110,7 +110,7 @@ Agent-Marketer/
 ├── CONTRIBUTING.md                    # Open-source contribution guidelines
 ├── GEMINI.md                          # Workspace rules: QAHERA-PRINT-001 & secret safety
 ├── agent.md                           # Master routing matrix & governance rules
-├── VERSION                            # Authoritative SemVer version (0.18.0)
+├── VERSION                            # Authoritative SemVer version (0.19.0)
 ├── CHANGELOG.md                       # Semantic release history
 ├── ROADMAP.md                         # Project milestones & release tracking
 ├── status.md                          # Operational status snapshot
@@ -269,6 +269,21 @@ agent-marketer audio synthesize --text "Welcome" --out data/vo.mp3
 
 ---
 
+## Alwkala Digital Labs Ecosystem
+
+`Agent-Marketer` is part of **[Alwkala Digital Labs](https://github.com/Alwkala-Digital-Labs)**, the AI research, product engineering, and open-source development arm of **[Alwkala Digital Agency](https://alwkala.com/agency/home)** (Cairo):
+
+| Project / Model | Focus | Link |
+|---|---|---|
+| **Akhet-Ra (آخت-رع)** | Local-first AI runtime with persistent SQLite memory & strict context isolation | [Overview](https://alwkala.com/akhet-ra/) · [AR](https://alwkala.com/akhet-ra/?lang=ar) |
+| **alwkala/Akhet-Ra1** | 4.2B Arabic-aware local language model (`GGUF`, `llama.cpp`) | [Hugging Face](https://huggingface.co/alwkala/Akhet-Ra1) |
+| **alwkala/Aton** | 2B bilingual edge agent & multimodal model (`Qwen3.5-2B` + optional `CLIP`) | [Hugging Face](https://huggingface.co/alwkala/Aton) |
+| **Qahera UI Kit** | Executable design language & component registry for agents and humans | [Site](https://alwkala.com/qahera/) · [Showcase](https://alwkala.com/qahera/showcase/) |
+| **ALWKALA Creative Studios** | AI creative suite & Ad Lab for prompt engineering and visual generation | [Studios](https://alwkala.com/studios/) |
+| **ClientX & SHAHEEN-OPS** | Agency operations & client delivery management platforms | [ClientX](https://alwkala.com/agency/products/clientx) · [All Products](https://alwkala.com/agency/products) |
+
+---
+
 ## Built On & Upstream Projects
 
 `Agent-Marketer` builds on and integrates the following open-source projects, design kits, and MCP ecosystems:
@@ -296,6 +311,6 @@ agent-marketer audio synthesize --text "Welcome" --out data/vo.mp3
 
 **Engineered & Maintained by [Alwkala Digital Agency](https://alwkala.com) — `الوكالة للحلول الرقمية`**
 <br/>
-<sub>Agent-Marketer `v0.18.0` • Marketing Intelligence, Paid Acquisition & Executive Reporting</sub>
+<sub>Agent-Marketer `v0.19.0` • Marketing Intelligence, Paid Acquisition & Executive Reporting</sub>
 
 </div>

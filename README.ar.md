@@ -2,12 +2,12 @@
 
 <img src="docs/assets/agent-marketer-hero.jpg" alt="Agent-Marketer — إطار تشغيل لوكلاء التسويق" width="100%"/>
 
-# إطار تشغيل وكلاء التسويق — `Agent-Marketer v0.18.0`
+# إطار تشغيل وكلاء التسويق — `Agent-Marketer v0.19.0`
 ### إطار تشغيل مفتوح المصدر لوكلاء التسويق
 
 **مهارات تسويقية قابلة لإعادة الاستخدام وأدوات Runtime محلية ومسارات مزودين وضوابط تشغيل لوكلاء البرمجة.**
 
-[![Version](https://img.shields.io/badge/Version-v0.18.0-6D28D9?style=for-the-badge)](VERSION)
+[![Version](https://img.shields.io/badge/Version-v0.19.0-6D28D9?style=for-the-badge)](VERSION)
 [![License](https://img.shields.io/badge/License-AGPL--3.0%20%7C%20Commercial-DC2626?style=for-the-badge)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](pyproject.toml)
 [![MCP Ready](https://img.shields.io/badge/MCP-Google%20Ads%20%7C%20Meta%20%7C%20Pipeboard%20%7C%20Adspirer-0284C7?style=for-the-badge)](tools/google_ads/tools_config.yaml)
@@ -112,7 +112,7 @@ Agent-Marketer/
 ├── CONTRIBUTING.md                    # دليل المساهمة ومعايير الكود
 ├── GEMINI.md                          # قواعد مساحة العمل: معيار QAHERA-PRINT-001 وأمان المفاتيح
 ├── agent.md                           # الموجه المركزي ومصفوفة التوجيه والحوكمة
-├── VERSION                            # رقم الإصدار المعتمد (0.18.0)
+├── VERSION                            # رقم الإصدار المعتمد (0.19.0)
 ├── CHANGELOG.md                       # سجل التغييرات الدلالي (SemVer)
 ├── ROADMAP.md                         # خارطة الطريق والإصدارات
 ├── status.md                          # تقرير الحالة التشغيلية الحالية
@@ -261,6 +261,21 @@ agent-marketer audio synthesize --text "مرحباً" --out data/vo.mp3
 
 ---
 
+## منظومة Alwkala Digital Labs
+
+ينتمي مشروع `Agent-Marketer` إلى منظومة **[Alwkala Digital Labs](https://github.com/Alwkala-Digital-Labs)**، الذراع البحثية وهندسة المنتجات والمصادر المفتوحة لـ **[شركة الوكالة للحلول الرقمية](https://alwkala.com/agency/home)** في القاهرة:
+
+| المشروع / النموذج | الدور | الرابط |
+|---|---|---|
+| **آخت-رع (`Akhet-Ra`)** | بيئة تشغيل ذكاء اصطناعي محلية بذاكرة `SQLite` دائمة وعزل للسياق | [العربية](https://alwkala.com/akhet-ra/?lang=ar) · [EN](https://alwkala.com/akhet-ra/) |
+| **alwkala/Akhet-Ra1** | نموذج لغوي محلي داعم للعربية بحجم `4.2B` (`GGUF`, `llama.cpp`) | [Hugging Face](https://huggingface.co/alwkala/Akhet-Ra1) |
+| **alwkala/Aton** | نموذج حافة ثنائي اللغة بحجم `2B` (`Qwen3.5-2B` + رؤية `CLIP` اختيارية) | [Hugging Face](https://huggingface.co/alwkala/Aton) |
+| **Qahera UI Kit** | لغة تصميم قابلة للتنفيذ وسجل مكونات موحد للوكلاء والمطورين | [الموقع](https://alwkala.com/qahera/) · [المعرض](https://alwkala.com/qahera/showcase/) |
+| **ALWKALA Creative Studios** | جناح إنتاج إبداعي بالذكاء الاصطناعي ومختبر إعلانات وتوليد صور | [Studios](https://alwkala.com/studios/) |
+| **ClientX وSHAHEEN-OPS** | أنظمة إدارة وتشغيل الوكالات وتسليم المشاريع | [ClientX](https://alwkala.com/agency/products/clientx) · [المنتجات](https://alwkala.com/agency/products) |
+
+---
+
 ## المشاريع والمصادر المعتمدة
 
 يعتمد مشروع `Agent-Marketer` ويبني فوق المشروعات والأطر مفتوحة المصدر وموصلات MCP التالية:
@@ -290,6 +305,6 @@ agent-marketer audio synthesize --text "مرحباً" --out data/vo.mp3
 
 **تطوير وإدارة [شركة الوكالة للحلول الرقمية — Alwkala Digital Agency](https://alwkala.com)**
 <br/>
-<sub>Agent-Marketer `v0.18.0` • استخبارات التسويق، تسويق الأداء، والتقارير التنفيذية</sub>
+<sub>Agent-Marketer `v0.19.0` • استخبارات التسويق، تسويق الأداء، والتقارير التنفيذية</sub>
 
 </div>

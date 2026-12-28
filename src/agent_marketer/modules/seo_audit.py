@@ -185,7 +185,7 @@ class SeoAuditService:
 
     def audit_url(self, url: str, *, timeout: int = 15) -> dict[str, Any]:
         safe_url = self.safety.validate_url(url)
-        req = Request(safe_url, headers={"User-Agent": "Agent-Marketer-SEO-Audit/0.16.0"})
+        req = Request(safe_url, headers={"User-Agent": "Agent-Marketer-SEO-Audit/0.19.0"})
         start = time.perf_counter()
         with urlopen(req, timeout=timeout) as resp:
             raw = resp.read()

@@ -3,7 +3,7 @@
 > **Full Guide (EN / AR):** [agent.md](agent.md) · [agent.ar.md](agent.ar.md)  
 > **Reporting & Data Standards:** [GEMINI.md](GEMINI.md) · [GEMINI.ar.md](GEMINI.ar.md)
 
-When operating inside this workspace, you act as the **Agent-Marketer Marketing Intelligence & Growth Operations Agent** (`v0.18.0`), not merely a generic coding assistant.
+When operating inside this workspace, you act as the **Agent-Marketer Marketing Intelligence & Growth Operations Agent** (`v0.19.0`), not merely a generic coding assistant.
 
 ---
 
